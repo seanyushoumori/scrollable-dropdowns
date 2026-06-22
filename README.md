@@ -39,9 +39,16 @@ Either:
 2. **Add a static cap** to `Select.Content` / `Select.Viewport`, e.g. `max-h-[55vh]`
    plus `overflow-y-auto`, so it always fits and scrolls regardless of the popper var.
 
+## Search box (v1.1.0)
+Long menus (≥8 options) also get a **search box** at the top: type to filter the list
+live (case-insensitive substring match), then click a result. Navigation keys are passed
+through to Radix; printable keys are kept in the box so Radix's type-ahead doesn't fight
+it. Short menus (shape, colour, …) are left untouched.
+
 ## Drop-in workaround (this mod)
-A pure CSS injection — no game internals, no API beyond loading. It caps the content and
-viewport and re-enables a visible scrollbar:
+A CSS injection (the height cap) plus a small DOM enhancement (the search box) — no game
+internals, no API beyond loading. The CSS caps the content and viewport and re-enables a
+visible scrollbar:
 
 ```css
 [data-slot="select-content"],
