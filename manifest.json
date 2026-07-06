@@ -2,7 +2,7 @@
   "id": "scrollable-dropdowns",
   "name": "Scrollable Dropdowns",
   "description": "Fixes dropdown menus that run off-screen when you have a lot of options — most noticeably the train-type selector once you've installed train packs. Caps long dropdowns to a scrollable height, and adds a search box to long menus so you can type to filter instead of scrolling dozens of entries.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": { "name": "abadsinger" },
   "main": "main.js",
   "dependencies": { "subway-builder": "^1.0.0" }
